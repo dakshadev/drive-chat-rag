@@ -1,0 +1,11 @@
+Flask
+flask-cors
+google-api-python-client
+google-auth-httplib2
+langchain
+langchain_community
+langchain-openai
+faiss-cpu
+sentence-transformers
+python-dotenv
+gunicorn
