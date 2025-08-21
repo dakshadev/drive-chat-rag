@@ -36,7 +36,7 @@ embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-
 
 llm = ChatOpenAI(
     model="mistralai/mistral-7b-instruct:free",
-    openai_api_key=os.getenv("OPENROUTER_API_KEY"),
+    openai_api_key=os.getenv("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"),
     openai_api_base="https://openrouter.ai/api/v1",
     headers={"HTTP-Referer": "http://localhost", "X-Title": "Google Drive RAG"},
 )
